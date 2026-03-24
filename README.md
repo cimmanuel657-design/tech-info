@@ -1,0 +1,2 @@
+# tech-info
+about technologies
